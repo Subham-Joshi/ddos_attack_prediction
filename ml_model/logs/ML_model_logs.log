@@ -1,11 +1,6 @@
 2025-08-27 11:34:58 INFO Initializing preprocessing while droping null entities and unwanted features for now  like ["Flow ID1", "Src IP", "Dst IP", "Src Port", "Dst Port", "Timestamp"] 
 2025-08-28 23:33:40 ERROR An error occurred while preprocessing the data: Too many indexers
 2025-08-28 23:38:32 ERROR An error occurred while preprocessing the data: Input X contains infinity or a value too large for dtype('float64').
-2025-08-28 23:40:52 ERROR An error occurred while preprocessing the data: Input X contains infinity or a value too large for dtype('float64').
-2025-08-30 11:20:52 ERROR An error occurred while preprocessing the data: Input X contains infinity or a value too large for dtype('float64').
-2025-08-30 21:10:50 ERROR An error occurred while preprocessing the data: Unable to allocate 7.96 GiB for an array with shape (14058111, 76) and data type float64
-2025-08-30 21:19:10 ERROR An error occurred while preprocessing the data: Unable to allocate 7.96 GiB for an array with shape (14058111, 76) and data type float64
-2025-08-30 21:28:09 ERROR An error occurred while preprocessing the data: Unable to allocate 7.96 GiB for an array with shape (14058111, 76) and data type float64
 2025-08-31 11:14:12 ERROR An error occurred while preprocessing the data: Unable to allocate 7.96 GiB for an array with shape (14058111, 76) and data type float64
 2025-08-31 11:39:12 ERROR An error occurred while preprocessing the data: Unable to allocate 8.01 GiB for an array with shape (76, 14137132) and data type float64
 2025-08-31 12:06:45 INFO Downcasted the data in hope to do scaling as float64 blows my RAM and also handled infinite values
@@ -15,15 +10,45 @@
 2025-09-03 19:00:29 ERROR An error occurred while preprocessing the data: 'numpy.ndarray' object has no attribute 'head'
 2025-09-03 19:16:49 ERROR An error occurred while preprocessing the data: setting an array element with a sequence. The requested array has an inhomogeneous shape after 1 dimensions. The detected shape was (2812,) + inhomogeneous part.
 2025-09-03 19:36:57 ERROR An error occurred while preprocessing the data: module 'pandas' has no attribute 'to_parquet'
-2025-09-03 19:41:33 INFO Scaled data to 'scaled_data.parquet' file without Ram explosion   to path ml_model\data\downcasted.parquet but may still contain infinite values
 2025-09-03 19:54:25 ERROR An error occurred while preprocessing the data: Length of values (14058110) does not match length of index (14058111)
 2025-09-04 10:34:58 ERROR An error occurred while preprocessing the data: 'Protocol'
 2025-09-04 10:38:27 ERROR An error occurred while preprocessing the data: operands could not be broadcast together with shapes (14058111,) (14058110,77) 
 2025-09-04 10:42:32 ERROR An error occurred while preprocessing the data: operands could not be broadcast together with shapes (14058111,) (14058111,77) 
-2025-09-04 10:56:36 ERROR An error occurred while preprocessing the data: Must have equal len keys and value when setting with an ndarray
-2025-09-04 11:02:03 ERROR An error occurred while preprocessing the data: Must have equal len keys and value when setting with an ndarray
 2025-09-04 11:09:22 ERROR An error occurred while preprocessing the data: Must have equal len keys and value when setting with an ndarray
 2025-09-04 11:12:58 ERROR An error occurred while preprocessing the data: Must have equal len keys and value when setting with an ndarray
 2025-09-04 11:28:30 ERROR An error occurred while preprocessing the data: 'method' object is not subscriptable
 2025-09-04 11:46:17 ERROR An error occurred while preprocessing the data: Must have equal len keys and value when setting with an ndarray
 2025-09-04 18:51:02 INFO Scaled data to 'scaled_data.parquet' file without Ram explosion   to path ml_model\data\scaled_dataset.parquet but may still contain infinite values
+2025-09-04 19:07:11 INFO The preprocesses part is  final done and didnt know that even the first step can be this time taking but yeah somehow did it now I am proceeding to Model training .....
+2025-09-04 19:35:49 DEBUG Falling back to TensorFlow client; we recommended you install the Cloud TPU client directly with pip install cloud-tpu-client.
+2025-09-09 18:36:07 INFO I am cut shorting to minimal columns required for prediction 
+2025-09-09 18:42:40 DEBUG Falling back to TensorFlow client; we recommended you install the Cloud TPU client directly with pip install cloud-tpu-client.
+2025-09-09 18:42:41 DEBUG Creating converter from 7 to 5
+2025-09-09 18:42:41 DEBUG Creating converter from 5 to 7
+2025-09-09 18:42:41 DEBUG Creating converter from 7 to 5
+2025-09-09 18:42:41 DEBUG Creating converter from 5 to 7
+2025-09-09 18:48:34 DEBUG Falling back to TensorFlow client; we recommended you install the Cloud TPU client directly with pip install cloud-tpu-client.
+2025-09-09 18:48:36 DEBUG Creating converter from 7 to 5
+2025-09-09 18:48:36 DEBUG Creating converter from 5 to 7
+2025-09-09 18:48:36 DEBUG Creating converter from 7 to 5
+2025-09-09 18:48:36 DEBUG Creating converter from 5 to 7
+2025-09-09 18:49:48 DEBUG Falling back to TensorFlow client; we recommended you install the Cloud TPU client directly with pip install cloud-tpu-client.
+2025-09-09 18:49:49 DEBUG Creating converter from 7 to 5
+2025-09-09 18:49:49 DEBUG Creating converter from 5 to 7
+2025-09-09 18:49:49 DEBUG Creating converter from 7 to 5
+2025-09-09 18:49:49 DEBUG Creating converter from 5 to 7
+2025-09-09 18:51:42 DEBUG Falling back to TensorFlow client; we recommended you install the Cloud TPU client directly with pip install cloud-tpu-client.
+2025-09-09 18:51:42 DEBUG Creating converter from 7 to 5
+2025-09-09 18:51:42 DEBUG Creating converter from 5 to 7
+2025-09-09 18:51:42 DEBUG Creating converter from 7 to 5
+2025-09-09 18:51:42 DEBUG Creating converter from 5 to 7
+2025-09-09 18:52:44 DEBUG Falling back to TensorFlow client; we recommended you install the Cloud TPU client directly with pip install cloud-tpu-client.
+2025-09-09 18:52:44 DEBUG Creating converter from 7 to 5
+2025-09-09 18:52:44 DEBUG Creating converter from 5 to 7
+2025-09-09 18:52:44 DEBUG Creating converter from 7 to 5
+2025-09-09 18:52:44 DEBUG Creating converter from 5 to 7
+2025-09-09 18:58:47 DEBUG Falling back to TensorFlow client; we recommended you install the Cloud TPU client directly with pip install cloud-tpu-client.
+2025-09-09 18:58:48 DEBUG Creating converter from 7 to 5
+2025-09-09 18:58:48 DEBUG Creating converter from 5 to 7
+2025-09-09 18:58:48 DEBUG Creating converter from 7 to 5
+2025-09-09 18:58:48 DEBUG Creating converter from 5 to 7
